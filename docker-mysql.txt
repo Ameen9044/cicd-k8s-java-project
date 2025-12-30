@@ -1,0 +1,16 @@
+1. run docker mysql-dev
+docker run --name mysql-dev \
+  -e MYSQL_ROOT_PASSWORD=root \
+  -e MYSQL_DATABASE=microservice_db \
+  -p 3306:3306 \
+  -d mysql:8.0
+
+2. stop 
+docker stop mysql-dev
+3. start
+docker start mysql-dev
+docker rm mysql-dev
+
+4. delete docker mysql-image
+docker rmi mysql:8.0
+
