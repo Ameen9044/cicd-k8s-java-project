@@ -17,8 +17,6 @@ docker rmi mysql:8.0
 docker exec -it mysql-dev bash
 ------------------
 docker vault-dev
-Unseal Key: 2Ek3sVUF/noPcop1zb+EoDBxDmS5XzH0sZja1ajdxV4=
-Root Token: root
 1.docker run --cap-add=IPC_LOCK \
   -e VAULT_DEV_ROOT_TOKEN_ID=root \
   -e VAULT_DEV_LISTEN_ADDRESS=0.0.0.0:8200 \
