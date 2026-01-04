@@ -38,3 +38,6 @@ kubectl exec -it <pod> -- sh
 login to mysql DB
 kubectl exec -it mysql-0 -- mysql -u root -p
 ----
+kubernetes port-forwarding
+kubectl port-forward svc/microservice-b 8081:8081
+
