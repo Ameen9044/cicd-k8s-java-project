@@ -2,7 +2,7 @@ server:
   port: 8081
 
 service-a:
-  base-url: http://localhost:8080
+  base-url: http://microservice-a:8080
 
 management:
   endpoints:

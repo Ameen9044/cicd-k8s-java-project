@@ -1,0 +1,6 @@
+com/microservice1/project1/entity/User.class
+com/microservice1/project1/repository/UserRepository.class
+com/microservice1/project1/controller/UserController.class
+com/microservice1/project1/health/ReadinessHealthIndicator.class
+com/microservice1/project1/service/MyUserService.class
+com/microservice1/project1/Microservice1Application.class

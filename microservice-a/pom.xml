@@ -9,8 +9,8 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.microservice1</groupId>
-	<artifactId>project1</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
+	<artifactId>microservice-a</artifactId>
+	<version>0.0.1</version>
 	<name>microservice1</name>
 	<description>microservice1 project for Spring Boot</description>
 	<url/>

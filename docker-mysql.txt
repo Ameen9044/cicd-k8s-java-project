@@ -13,4 +13,28 @@ docker rm mysql-dev
 
 4. delete docker mysql-image
 docker rmi mysql:8.0
+5. login to mysql docker
+docker exec -it mysql-dev bash
+------------------
+docker vault-dev
+Unseal Key: 2Ek3sVUF/noPcop1zb+EoDBxDmS5XzH0sZja1ajdxV4=
+Root Token: root
+1.docker run --cap-add=IPC_LOCK \
+  -e VAULT_DEV_ROOT_TOKEN_ID=root \
+  -e VAULT_DEV_LISTEN_ADDRESS=0.0.0.0:8200 \
+  -p 8200:8200 \
+  --name vault-dev \
+  hashicorp/vault:1.15
 
+2.heathcheck
+ curl http://localhost:8200/v1/sys/health
+3.docker exec -it vault-dev sh
+--------------
+minikube docker-env (point docker to kubernetes docker daemon)
+-----
+login to pod
+kubectl exec -it <pod> -- sh
+
+login to mysql DB
+kubectl exec -it mysql-0 -- mysql -u root -p
+----

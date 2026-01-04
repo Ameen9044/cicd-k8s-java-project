@@ -1,0 +1,5 @@
+com/microservice2/config/WebClientConfig.class
+com/microservice2/client/ServiceAClient.class
+com/microservice2/controller/UserProxyController.class
+com/microservice2/project2/Project2Application.class
+com/microservice2/dto/UserDto.class
